@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ecfdf5, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- LOGIN CARD ---------- */
+.login-box {
+  background: #ffffff;
+  width: 350px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #065f46;
+}
+
+/* ---------- INPUTS ---------- */
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #86efac;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.login-box input:focus {
+  border-color: #4ade80;
+  outline: none;
+}
+
+/* ---------- BUTTON ---------- */
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #4ade80;
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #22c55e;
+}
+
+/* ---------- LINKS ---------- */
+.login-box .links {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-box a {
+  color: #4ade80;
+  text-decoration: none;
+}
+
+.login-box a:hover {
+  text-decoration: underline;
+}
